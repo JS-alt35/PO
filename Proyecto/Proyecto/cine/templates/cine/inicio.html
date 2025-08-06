@@ -1,0 +1,20 @@
+{% load static  %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inicio - CinePlan</title>
+  <link rel="stylesheet" href="{% static 'cine/style.css' %}">
+</head>
+<body>
+  <h1>Bienvenido a CinePlan</h1>
+  <nav>
+    <a href="{% url 'inicio' %}">Inicio</a>
+    <a href="{% url 'funciones' %}">Funciones</a>
+    <a href="{% url 'asientos' %}">Asientos</a>
+    <a href="{% url 'comentarios' %}">Comentarios</a>
+  </nav>
+  <p>Planifica tu experiencia en el cine con facilidad.</p>
+  <img src="cine.jpg" alt="Imagen del cine" width="300">
+</body>
+</html>

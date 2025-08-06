@@ -1,0 +1,155 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #0a0a0a, #1c1c1c);
+  color: #f1f1f1;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+/* Estilo del header */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.5em;
+  color: #e50914;
+  text-shadow: 2px 2px 4px #000;
+}
+
+/* Navegación */
+nav {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+nav a {
+  color: #f1f1f1;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 10px;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background: #e50914;
+  color: #fff;
+}
+
+/* Listas */
+ul {
+  list-style-type: none;
+  margin: 20px auto;
+  max-width: 500px;
+  background-color: #222;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+}
+
+ul li {
+  padding: 12px;
+  border-bottom: 1px solid #444;
+}
+
+ul li:last-child {
+  border-bottom: none;
+}
+
+/* Botones */
+button {
+  background-color: #e50914;
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  font-size: 1em;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #ff1f30;
+  transform: scale(1.05);
+}
+
+/* Formularios */
+form {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #111;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+}
+
+form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  background: #333;
+  border: 1px solid #555;
+  border-radius: 8px;
+  color: white;
+}
+
+/* Sección de asientos */
+#asientos {
+  display: grid;
+  grid-template-columns: repeat(4, 40px);
+  gap: 10px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.asiento {
+  width: 40px;
+  height: 40px;
+  background-color: #444;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+  box-shadow: 0 0 8px rgba(0,0,0,0.3);
+}
+
+.asiento:hover {
+  transform: scale(1.1);
+}
+
+.ocupado {
+  background-color: #990000;
+  cursor: not-allowed;
+}
+
+.seleccionado {
+  background-color: #00c853;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  #asientos {
+    grid-template-columns: repeat(3, 40px);
+  }
+
+  h1 {
+    font-size: 1.8em;
+  }
+
+  nav a {
+    display: block;
+    margin: 10px 0;
+  }
+}
